@@ -9,8 +9,8 @@
 
 Email Me 👉 ✉️ **ahakenancy@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
-- 🔭 **I’m currently working on:** Drug Inventory and Supply chain Tracking system
-- 🌱 **I’m currently learning:** About Machine Learning, Deep Learning & Cloud Technologies
+- 🔭 **I’m currently working on:** Hybrid Quantum–Classical Machine Learning Classifier
+- 🌱 **I’m currently learning:** About Deep Learning & Cloud Technologies
 - 😄 **Pronouns:** She/Her
 - ⚡ **Fun fact:** I Love Tech and Tech Love Me
 
