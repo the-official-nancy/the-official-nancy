@@ -92,10 +92,6 @@ Email Me 👉 ✉️ **ahakenancy@gmail.com** For Collaboration/Project or Anyth
 </div>
 
 <div align="center">
-  <img src="https://readme-summary-cards.vercel.app/api/cards/profile-details?username=the-official-nancy&theme=radical">
-</div>
-
-<div align="center">
   <a href="https://github.com/the-official-nancy">
     <img
       src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=the-official-nancy&theme=radical"
