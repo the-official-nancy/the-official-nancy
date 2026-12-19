@@ -71,21 +71,6 @@ Email Me 👉 ✉️ **ahakenancy@gmail.com** For Collaboration/Project or Anyth
 ---
 
 # 🔥 My GitHub Stats:
-<table align="center">
-  <tr>
-    <td align="center">
-      <a href="https://github.com/the-official-nancy">
-        <img height="200px" src="https://github-readme-stats.shion.dev/api?username=the-official-nancy&show_icons=true&theme=radical&include_all_commits=true&count_private=true" />
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://github.com/the-official-nancy">
-        <img height="200px" src="https://github-readme-stats.shion.dev/api/top-langs?username=the-official-nancy&layout=compact&theme=radical&include_all_commits=true&count_private=true" />
-      </a>
-    </td>
-  </tr>
-</table>
-
 <div align="center">
 
   <a href="https://github.com/the-official-nancy">
@@ -108,6 +93,16 @@ Email Me 👉 ✉️ **ahakenancy@gmail.com** For Collaboration/Project or Anyth
 
 <div align="center">
   <img src="https://readme-summary-cards.vercel.app/api/cards/profile-details?username=the-official-nancy&theme=radical">
+</div>
+
+<div align="center">
+  <a href="https://github.com/the-official-nancy">
+    <img
+      src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=the-official-nancy&theme=radical"
+      alt="Nancy's GitHub Profile Summary"
+      width="90%"
+    />
+  </a>
 </div>
 
 ---
