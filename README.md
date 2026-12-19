@@ -87,6 +87,26 @@ Email Me 👉 ✉️ **ahakenancy@gmail.com** For Collaboration/Project or Anyth
 </table>
 
 <div align="center">
+
+  <a href="https://github.com/the-official-nancy">
+    <img
+      height="180"
+      src="https://github-stats-extended.vercel.app/api?username=the-official-nancy&show_icons=true&theme=radical"
+      alt="Nancy's GitHub Stats"
+    />
+  </a>
+
+  <a href="https://github.com/the-official-nancy">
+    <img
+      height="180"
+      src="https://github-stats-extended.vercel.app/api/top-langs?username=the-official-nancy&layout=compact&theme=radical"
+      alt="Nancy's Top Languages"
+    />
+  </a>
+
+</div>
+
+<div align="center">
   <img src="https://readme-summary-cards.vercel.app/api/cards/profile-details?username=the-official-nancy&theme=radical">
 </div>
 
